@@ -4,5 +4,7 @@ streamlit
 python-dotenv
 PyPDF2
 langchain_huggingface
+debugpy
+ipdb
 
 -e .
