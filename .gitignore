@@ -1,0 +1,4 @@
+env
+.env    
+logs
+mcq_generator.egg-info
